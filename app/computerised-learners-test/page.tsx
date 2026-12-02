@@ -1,3 +1,4 @@
+import { InstallLink } from "../campaign-links";
 import { siteMetadata } from "../seo";
 import type { Metadata } from "next";
 
@@ -74,7 +75,7 @@ export default function ComputerisedTestPage() {
                 <li><b>Drill weak sections.</b> Separate road rules, signs and vehicle controls, then return to a mixed mock.</li>
                 <li><b>Read before clicking.</b> A few calm seconds are cheaper than a rushed mistake.</li>
               </ol>
-              <p><a className="button" href={APP_URL}>Start computerised K53 practice ↗</a></p>
+              <p><InstallLink className="button" href={APP_URL}>Start computerised K53 practice ↗</InstallLink></p>
 
               <h2 id="sources">Sources and transparency</h2>
               <div className="source-cards">

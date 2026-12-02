@@ -1,3 +1,4 @@
+import { InstallLink } from "../../campaign-links";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -68,7 +69,7 @@ export default async function AppLinkFallbackPage({ params }: Props) {
             <p>{description}</p>
             <div className="section-actions">
               <GooglePlayButton>Install on Google Play</GooglePlayButton>
-              <Link className="button" href={webUrl}>{webLabel}</Link>
+              {webUrl === APP_URL ? <InstallLink className="button" href={webUrl}>{webLabel}</InstallLink> : <Link className="button" href={webUrl}>{webLabel}</Link>}
             </div>
           </div>
         </section>
